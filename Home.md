@@ -1,1 +1,1 @@
-Welcome to the reds wiki!
+**Radar Emulation Display System**
