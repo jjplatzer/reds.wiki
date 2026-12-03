@@ -1,0 +1,1 @@
+The Standard Terminal Automation Replacement System (STARS) offers a variety of commands.
